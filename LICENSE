@@ -1,0 +1,14 @@
+# Upstream notices — no license is claimed by this repository itself
+
+`eda-cad-builder-bench-cvdp-heavy` is a **repackaging** of third-party content. Nothing in it
+is authored here; the license of every file is the one its upstream author gave it. This file
+only points at those licenses. Source, versions and hashes: [SOURCE.md](SOURCE.md), `MANIFEST.sha256`.
+
+| Content | License | Where the text lives |
+|---|---|---|
+| NVIDIA CVDP benchmark dataset — problem text / context (the `cvdp_v1.1.0_agentic_heavy_code_generation_public/` directory, kept verbatim) | CC BY 4.0 (non-code) · Apache-2.0 (code) — see the upstream dataset's `README.md` in that directory | in the dataset directory |
+| Each `*.bundle` (optionally split as `*.part-NN`) | **the license of the original open-source repository it is a snapshot of** — differs per bundle (MIT, BSD, Apache-2.0, ISC, GPLv2/GPLv3, …) | inside each bundle: `git clone <bundle> <dir>` then see `LICENSE*` / `COPYING*` at its root |
+
+Redistribution and use of a bundle is governed by that bundle's own license, including the
+copyleft obligations of GPL-licensed bundles. The full list of upstream repositories is the
+table in [SOURCE.md](SOURCE.md).

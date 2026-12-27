@@ -7,4 +7,5 @@ per-task context. Mounted as a submodule at `vendor/external/cvdp-heavy/` and re
 Running the tasks needs nothing from here.
 
 - Source, scope and licences: [SOURCE.md](SOURCE.md)
+- Licences: this repo claims none — see [LICENSE](LICENSE) (upstream notices: CVDP text CC BY 4.0, code Apache-2.0; each bundle under its own repo's license).
 - Integrity: `shasum -a 256 -c MANIFEST.sha256` in this directory
